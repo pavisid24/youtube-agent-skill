@@ -38,6 +38,330 @@ st.set_page_config(
 )
 
 
+# Premium colorful UI theme — Divine Essence Creator Studio
+st.markdown(
+    """
+    <style>
+    :root {
+        --studio-ink: #251b36;
+        --studio-purple: #6d3fd1;
+        --studio-pink: #e85d9e;
+        --studio-gold: #d6a84f;
+        --studio-soft: #fbf7ff;
+    }
+
+    .stApp {
+        background:
+            radial-gradient(ellipse at 5% 0%, rgba(232,93,158,.13), transparent 32%),
+            radial-gradient(ellipse at 95% 4%, rgba(109,63,209,.14), transparent 30%),
+            linear-gradient(180deg, #fffaff 0%, #f7f5ff 48%, #fff9f4 100%);
+        color: var(--studio-ink);
+    }
+
+    [data-testid="stHeader"] {
+        background: rgba(255,250,255,.78);
+        backdrop-filter: blur(12px);
+    }
+
+    [data-testid="stSidebar"] {
+        background: linear-gradient(165deg, #2b1d45 0%, #49266e 48%, #733c78 100%);
+        border-right: 1px solid rgba(255,255,255,.14);
+    }
+    [data-testid="stSidebar"] * {
+        color: #fff8ff;
+    }
+    [data-testid="stSidebar"] [data-testid="stWidgetLabel"] {
+        color: #f5dff4;
+    }
+    [data-testid="stSidebar"] input,
+    [data-testid="stSidebar"] textarea,
+    [data-testid="stSidebar"] [data-baseweb="select"] > div {
+        color: #2b1d45 !important;
+        background: #fffaff !important;
+        border-radius: 12px !important;
+    }
+
+    h1, h2, h3 {
+        color: #34204e !important;
+        letter-spacing: -.025em;
+    }
+    h1 {
+        background: linear-gradient(90deg, #6d3fd1 0%, #e85d9e 58%, #b8892f 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-weight: 800 !important;
+    }
+    h2, h3 {
+        font-weight: 750 !important;
+    }
+
+    [data-testid="stTabs"] [data-baseweb="tab-list"] {
+        gap: 7px;
+        padding: 8px 9px;
+        background: rgba(255,255,255,.78);
+        border: 1px solid rgba(109,63,209,.12);
+        border-radius: 16px;
+        box-shadow: 0 8px 24px rgba(52,32,78,.06);
+    }
+    [data-testid="stTabs"] button[data-baseweb="tab"] {
+        border-radius: 11px;
+        padding: 8px 14px;
+        color: #6c5b83;
+        font-weight: 650;
+        transition: all .18s ease;
+    }
+    [data-testid="stTabs"] button[data-baseweb="tab"]:hover {
+        background: #f4eaff;
+        color: #6d3fd1;
+    }
+    [data-testid="stTabs"] button[aria-selected="true"] {
+        background: linear-gradient(110deg, #6d3fd1, #b14db4);
+        color: white !important;
+        box-shadow: 0 5px 14px rgba(109,63,209,.22);
+    }
+    [data-testid="stTabs"] button[aria-selected="true"] p {
+        color: white !important;
+    }
+    [data-testid="stTabs"] [data-baseweb="tab-highlight"] {
+        background: transparent;
+    }
+
+    [data-testid="stMetric"] {
+        background: linear-gradient(145deg, rgba(255,255,255,.96), rgba(255,246,252,.95));
+        border: 1px solid rgba(214,168,79,.24);
+        border-radius: 18px;
+        padding: 18px 20px;
+        box-shadow: 0 10px 26px rgba(52,32,78,.07);
+    }
+    [data-testid="stMetricLabel"] {
+        color: #7d668f !important;
+        font-weight: 650;
+    }
+    [data-testid="stMetricValue"] {
+        color: #6d3fd1 !important;
+        font-weight: 800;
+    }
+
+    [data-testid="stVerticalBlockBorderWrapper"] {
+        border-radius: 18px !important;
+        border-color: rgba(109,63,209,.16) !important;
+        box-shadow: 0 8px 24px rgba(52,32,78,.045);
+    }
+    [data-testid="stAlert"] {
+        border-radius: 14px;
+    }
+
+    .stButton > button,
+    .stDownloadButton > button,
+    [data-testid="stFormSubmitButton"] > button {
+        border-radius: 13px;
+        border: 1px solid rgba(109,63,209,.18);
+        font-weight: 700;
+        transition: transform .15s ease, box-shadow .15s ease;
+    }
+    .stButton > button[kind="primary"],
+    [data-testid="stFormSubmitButton"] > button[kind="primary"] {
+        color: white;
+        background: linear-gradient(110deg, #6d3fd1 0%, #b14db4 58%, #e85d9e 100%);
+        border: 0;
+        box-shadow: 0 7px 18px rgba(109,63,209,.24);
+    }
+    .stButton > button:hover,
+    .stDownloadButton > button:hover,
+    [data-testid="stFormSubmitButton"] > button:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 9px 20px rgba(109,63,209,.16);
+        border-color: #b98be8;
+    }
+
+    input, textarea, [data-baseweb="select"] > div,
+    [data-testid="stDateInput"] input {
+        border-radius: 12px !important;
+        border-color: rgba(109,63,209,.22) !important;
+    }
+    input:focus, textarea:focus {
+        border-color: #9b6be2 !important;
+        box-shadow: 0 0 0 2px rgba(109,63,209,.12) !important;
+    }
+
+    [data-testid="stFileUploader"] section {
+        background: linear-gradient(135deg, #fff8fd, #f6f0ff);
+        border: 1px dashed rgba(109,63,209,.4);
+        border-radius: 16px;
+    }
+    [data-testid="stDataFrame"] {
+        border: 1px solid rgba(109,63,209,.15);
+        border-radius: 14px;
+        overflow: hidden;
+    }
+    hr {
+        border-color: rgba(109,63,209,.13) !important;
+    }
+
+    @media (max-width: 768px) {
+        [data-testid="stTabs"] [data-baseweb="tab-list"] {
+            gap: 4px;
+            border-radius: 12px;
+        }
+        [data-testid="stTabs"] button[data-baseweb="tab"] {
+            padding: 7px 9px;
+            font-size: 13px;
+        }
+    }
+    
+    /* Subtle premium motion */
+    @keyframes studio-gradient-drift {
+        0%   { background-position: 0% 50%; }
+        50%  { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+    @keyframes studio-soft-glow {
+        0%, 100% { opacity: .55; transform: scale(1); }
+        50%      { opacity: .9; transform: scale(1.035); }
+    }
+    @keyframes studio-title-in {
+        from { opacity: 0; transform: translateY(8px); }
+        to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes studio-button-sheen {
+        0%   { left: -130%; }
+        100% { left: 150%; }
+    }
+
+    .stApp {
+        background-size: 180% 180%;
+        animation: studio-gradient-drift 24s ease-in-out infinite;
+    }
+
+    h1 {
+        background-size: 220% auto !important;
+        animation:
+            studio-gradient-drift 12s ease-in-out infinite,
+            studio-title-in .65s ease-out both;
+    }
+
+    [data-testid="stMetric"] {
+        position: relative;
+        overflow: hidden;
+        transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    }
+    [data-testid="stMetric"]:hover {
+        transform: translateY(-3px);
+        border-color: rgba(214,168,79,.48);
+        box-shadow: 0 14px 32px rgba(52,32,78,.12);
+    }
+    [data-testid="stMetric"]::after {
+        content: "";
+        position: absolute;
+        inset: -35% -60%;
+        pointer-events: none;
+        background: linear-gradient(110deg, transparent 42%, rgba(255,255,255,.42) 50%, transparent 58%);
+        transform: translateX(-70%) rotate(8deg);
+        opacity: 0;
+        transition: opacity .25s ease;
+    }
+    [data-testid="stMetric"]:hover::after {
+        opacity: 1;
+        animation: studio-button-sheen 1.1s ease forwards;
+    }
+
+    .stButton > button,
+    .stDownloadButton > button,
+    [data-testid="stFormSubmitButton"] > button {
+        position: relative;
+        overflow: hidden;
+    }
+    .stButton > button[kind="primary"]::after,
+    [data-testid="stFormSubmitButton"] > button[kind="primary"]::after {
+        content: "";
+        position: absolute;
+        top: -20%;
+        bottom: -20%;
+        left: -130%;
+        width: 55%;
+        background: linear-gradient(100deg, transparent, rgba(255,255,255,.32), transparent);
+        transform: skewX(-18deg);
+        pointer-events: none;
+    }
+    .stButton > button[kind="primary"]:hover::after,
+    [data-testid="stFormSubmitButton"] > button[kind="primary"]:hover::after {
+        animation: studio-button-sheen .85s ease;
+    }
+
+    [data-testid="stTabs"] button[data-baseweb="tab"] {
+        transition: color .18s ease, background .18s ease, transform .18s ease;
+    }
+    [data-testid="stTabs"] button[data-baseweb="tab"]:hover {
+        transform: translateY(-1px);
+    }
+
+    [data-testid="stSidebar"] {
+        background-size: 200% 200%;
+        animation: studio-gradient-drift 28s ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .stApp, h1, [data-testid="stSidebar"] {
+            animation: none !important;
+        }
+        *, *::before, *::after {
+            transition-duration: .01ms !important;
+            animation-duration: .01ms !important;
+            animation-iteration-count: 1 !important;
+        }
+    }
+
+    .studio-brand {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin: 0 0 8px 0;
+    }
+    .studio-play-logo {
+        width: 56px;
+        height: 56px;
+        flex: 0 0 56px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 12px;
+        background: linear-gradient(135deg, #b64db5 0%, #e85d9e 100%);
+        box-shadow: 0 8px 20px rgba(182,77,181,.22);
+    }
+    .studio-play-logo svg {
+        width: 28px;
+        height: 28px;
+        display: block;
+        fill: #ffffff;
+    }
+    .studio-brand-title {
+        margin: 0;
+        font-size: clamp(30px, 4vw, 44px);
+        line-height: 1.12;
+        font-weight: 800;
+        letter-spacing: -.025em;
+        background: linear-gradient(90deg, #6d3fd1 0%, #e85d9e 58%, #b8892f 100%);
+        background-size: 200% auto;
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: studio-gradient-shift 8s ease-in-out infinite;
+    }
+    @keyframes studio-gradient-shift {
+        0%, 100% { background-position: 0% center; }
+        50% { background-position: 100% center; }
+    }
+    @media (max-width: 600px) {
+        .studio-play-logo { width: 44px; height: 44px; flex-basis: 44px; }
+        .studio-brand { gap: 10px; }
+    }
+    </style>
+    """,
+    unsafe_allow_html=True
+)
+
+
 def load_json(path, default):
     if not path.exists():
         return default
@@ -244,7 +568,15 @@ def run_skill(script, *args):
 channels = load_json(CHANNELS_FILE, [])
 calendar = load_json(CALENDAR_FILE, [])
 
-st.title("▶️ YouTube AI Studio")
+st.markdown(
+    """<div class="studio-brand">
+      <div class="studio-play-logo" aria-label="YouTube play logo">
+        <svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>
+      </div>
+      <div class="studio-brand-title">YouTube AI Studio</div>
+    </div>""",
+    unsafe_allow_html=True,
+)
 st.caption("One workspace. Multiple YouTube channels.")
 
 # Sidebar: channel management
